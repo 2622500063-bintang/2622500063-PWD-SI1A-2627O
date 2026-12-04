@@ -92,3 +92,4 @@
 
 === Riwayat Pengembangan (COMMIT) ===
 [pertemuan-12] : menyalin artefak pertemuan-11 ke pertemuan-12 sebagai baseline
+[pertemuan-12] : menyiapkan direktori dan lingkungan pengembangan pertemuan-12

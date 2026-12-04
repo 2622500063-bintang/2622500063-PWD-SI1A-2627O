@@ -94,3 +94,4 @@
 [pertemuan-12] : menyalin artefak pertemuan-11 ke pertemuan-12 sebagai baseline
 [pertemuan-12] : menyiapkan direktori dan lingkungan pengembangan pertemuan-12
 [pertemuan-12] : memeriksa kesiapan basis data dan tabel kontak P12
+[pertemuan-12] : menerapkan validasi sisi peladen pada formulir P12

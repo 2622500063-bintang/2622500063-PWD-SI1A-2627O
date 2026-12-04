@@ -100,3 +100,4 @@
 [pertemuan-12] : menentukan kueri INSERT data kontak P12
 [pertemuan-12] : menyiapkan statement INSERT menggunakan mysqli_prepare
 [pertemuan-12] : mengikat parameter kueri INSERT menggunakan MySQLi
+[pertemuan-12] : menjalankan kueri INSERT menggunakan MySQLi

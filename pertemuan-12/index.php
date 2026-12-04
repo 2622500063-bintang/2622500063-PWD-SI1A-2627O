@@ -5,7 +5,7 @@ require_once("fungsi.php"); # P11
 require_once("koneksi.php"); # P11
 
 // P11: Mengambil data kontak dari basis data.
-$sql = "SELECT * FROM tbl_kontak_2622500005";
+$sql = "SELECT * FROM tbl_kontak_2622500063";
 $hasil = mysqli_query($koneksi, $sql);
 
 if (!$hasil) {
@@ -139,7 +139,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $minat = implode(", ", $minatValid);
 
     // Menyiapkan kueri INSERT.
-    $sqlInsert = "INSERT INTO tbl_kontak_2622500005 (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan) 
+    $sqlInsert = "INSERT INTO tbl_kontak_2622500063 (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan) 
     VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
 
     $stmt = mysqli_prepare($koneksi, $sqlInsert);
@@ -201,8 +201,8 @@ unset($_SESSION["status_validasi"]);
 unset($_SESSION["old_input"]);
 
 // P6
-$nim = "2622500005";
-$namaMahasiswa = "Michael Jiven Singh";
+$nim = "2622500063";
+$namaMahasiswa = "BINTANG RAIFALAKASHA";
 $programStudi = "SI";
 $tahunAkademik = "2026/2027";
 $semester = 1;
@@ -211,7 +211,7 @@ $statusAktif = true;
 $catatanTambahan = null;
 
 const NAMA_MATA_KULIAH = "Pemrograman Web Dasar";
-const PROFIL_GITHUB = "michael-jiven";
+const PROFIL_GITHUB = "2622500063-bintang";
 
 $batasSemester = 8;
 $sisaSemester = $batasSemester - $semester;

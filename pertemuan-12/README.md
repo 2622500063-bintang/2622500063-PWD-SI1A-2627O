@@ -102,3 +102,4 @@
 [pertemuan-12] : mengikat parameter kueri INSERT menggunakan MySQLi
 [pertemuan-12] : menjalankan kueri INSERT menggunakan MySQLi
 [pertemuan-12] : menutup statement setelah proses INSERT P12
+[pertemuan-12] : menguji penyimpanan data dan penanganan INSERT P12

@@ -96,3 +96,4 @@
 [pertemuan-12] : memeriksa kesiapan basis data dan tabel kontak P12
 [pertemuan-12] : menerapkan validasi sisi peladen pada formulir P12
 [pertemuan-12] : mengolah dan memvalidasi pilihan checkbox P12
+[pertemuan-12] : menguji validasi dan normalisasi data formulir P12
